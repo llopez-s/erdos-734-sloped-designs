@@ -1,0 +1,33 @@
+determinants 2 40 formal identities 1
+tori 2 1 subfield orbits []
+flags 2 valid projections 12 sum squares 10 largest multiplicity 1
+incidences 2 ordered pairs by type 12 7 1
+determinants 3 234 formal identities 0
+tori 3 3 subfield orbits []
+flags 3 valid projections 52 sum squares 96 largest multiplicity 2
+incidences 3 ordered pairs by type 36 33 3
+determinants 4 778 formal identities 1
+tori 4 6 subfield orbits [2, 3]
+flags 4 valid projections 146 sum squares 172 largest multiplicity 3
+incidences 4 ordered pairs by type 80 125 5
+determinants 5 1936 formal identities 0
+tori 5 10 subfield orbits []
+flags 5 valid projections 600 sum squares 716 largest multiplicity 5
+incidences 5 ordered pairs by type 214 267 25
+determinants 7 7510 formal identities 0
+tori 7 21 subfield orbits []
+flags 7 valid projections 2430 sum squares 2232 largest multiplicity 7
+incidences 7 ordered pairs by type 536 1132 54
+determinants 9 20508 formal identities 0
+tori 9 36 subfield orbits [4, 6]
+incidences 9 ordered pairs by type 1182 3278 96
+determinants 11 45634 formal identities 0
+tori 11 55 subfield orbits []
+incidences 11 ordered pairs by type 2142 7351 209
+exhaustive triples 2 204 formal identities 3
+exhaustive triples 3 6338 formal identities 0
+exhaustive triples 4 67690 formal identities 10
+exhaustive triples 5 413427 formal identities 0
+affine 9 changes 72 distinct conjugates 12
+affine 25 changes 600 distinct conjugates 30
+affine 49 changes 2352 distinct conjugates 56

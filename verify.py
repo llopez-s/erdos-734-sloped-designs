@@ -1,4 +1,4 @@
-"""Verify the distributed files and repeat the original sloped-layer checks. No network access."""
+"""Verify the distributed files and repeat the sloped-layer and projective checks. No network access."""
 from hashlib import sha256
 from pathlib import Path
 import subprocess
@@ -9,7 +9,9 @@ FILES = {".gitattributes", "README.md", "sloped-families.tex", "sloped-families.
          "Fibres.lean", "check.py", "examples.py", "checks.txt", "verify.py",
          "mixed/README.md", "mixed/Pattern.lean", "mixed/cubic.py",
          "mixed/mixed-quadratics.pdf", "mixed/mixed-quadratics.tex",
-         "mixed/rows.py", "mixed/shifted.py"}
+         "mixed/rows.py", "mixed/shifted.py",
+         "projective/README.md", "projective/projective.tex", "projective/projective.pdf",
+         "projective/projective.py", "projective/checks.txt"}
 
 
 def main():
@@ -33,7 +35,13 @@ def main():
         print(f"Finished {script}")
     if "".join(outputs) != (ROOT / "checks.txt").read_text(encoding="utf-8"):
         raise SystemExit("Output differs from checks.txt. Compare the scripts individually.")
-    print("Both sloped-layer transcripts match. See mixed/README.md for the companion checks.")
+    print("Both sloped-layer transcripts match.")
+    projective = ROOT / "projective"
+    output = subprocess.check_output([sys.executable, "-B", "projective.py"], cwd=projective,
+                                     text=True, encoding="utf-8")
+    if output != (projective / "checks.txt").read_text(encoding="utf-8"):
+        raise SystemExit("Projective output differs from projective/checks.txt.")
+    print("Projective transcript matches. See mixed/README.md for the quadratic checks.")
 
 
 if __name__ == "__main__":
