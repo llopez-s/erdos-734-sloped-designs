@@ -1,4 +1,4 @@
-"""Verify the distributed files and repeat the finite checks. No network access."""
+"""Verify the distributed files and repeat the original sloped-layer checks. No network access."""
 from hashlib import sha256
 from pathlib import Path
 import subprocess
@@ -6,7 +6,10 @@ import sys
 
 ROOT = Path(__file__).resolve().parent
 FILES = {".gitattributes", "README.md", "sloped-families.tex", "sloped-families.pdf",
-         "Fibres.lean", "check.py", "examples.py", "checks.txt", "verify.py"}
+         "Fibres.lean", "check.py", "examples.py", "checks.txt", "verify.py",
+         "mixed/README.md", "mixed/Pattern.lean", "mixed/cubic.py",
+         "mixed/mixed-quadratics.pdf", "mixed/mixed-quadratics.tex",
+         "mixed/rows.py", "mixed/shifted.py"}
 
 
 def main():
@@ -30,7 +33,7 @@ def main():
         print(f"Finished {script}")
     if "".join(outputs) != (ROOT / "checks.txt").read_text(encoding="utf-8"):
         raise SystemExit("Output differs from checks.txt. Compare the scripts individually.")
-    print("Both transcripts match. Lean and typesetting are separate checks.")
+    print("Both sloped-layer transcripts match. See mixed/README.md for the companion checks.")
 
 
 if __name__ == "__main__":
