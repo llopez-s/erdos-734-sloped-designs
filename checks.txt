@@ -1,0 +1,35 @@
+q   triples   discarded   largest-good-fibre   transports
+ 2         8           8                    0            8
+ 3        54          42                    2          108
+ 4       246         156                    2          576
+ 5       628         332                    2         2000
+ 7      2922        1158                    2        12348
+ 8      5642        1988                    2        25088
+ 9      8904        2808                    2        46656
+11     21310        5570                    2       133100
+13     43644        9732                    2       316368
+16    108690       19860                    2       921600
+case q points ordered-covered ordered-uncovered repeated-incidences histogram
+trace 4 16 192 0 0 [(2, 48), (4, 8)]
+shared 4 8 32 0 0 [(2, 16)]
+trimmed 4 16 192 0 0 [(2, 12), (3, 4), (4, 12)]
+double images 4 16
+covariance subsets 4 65536
+trace 8 64 3584 0 0 [(4, 224), (8, 16)]
+shared 8 32 768 0 0 [(4, 64)]
+fragments 8 58 2806 136 16 [(3, 8), (4, 2), (5, 4), (6, 11), (7, 22), (8, 25)]
+trimmed 8 64 3584 0 0 [(2, 56), (7, 8), (8, 56)]
+double images 8 64
+exact edits (sign, count) 8 [(-1, 15), (0, 2), (1, 7)]
+trace 16 256 61440 0 0 [(8, 960), (16, 32)]
+shared 16 128 14336 0 0 [(8, 256)]
+fragments 16 232 49720 736 32 [(3, 16), (10, 2), (11, 4), (12, 15), (13, 33), (14, 73), (15, 79), (16, 50)]
+trimmed 16 256 61440 0 0 [(2, 240), (15, 16), (16, 240)]
+double images 16 256
+exact edits (sign, count) 16 [(-1, 47), (0, 5), (1, 44)]
+prime 7 21 294 0 0 [(3, 49)]
+double images 7 63
+exact edits (sign, count) 7 [(-1, 2), (0, 1), (1, 2)]
+prime 13 78 5070 0 0 [(6, 169)]
+double images 13 234
+exact edits (sign, count) 13 [(-1, 15), (0, 2), (1, 12)]
