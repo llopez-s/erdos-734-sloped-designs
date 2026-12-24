@@ -1,5 +1,7 @@
 # Block-size multiplicities in sloped quadratic families
 
+**Companion paper.** [Block multiplicities on mixed quadratic graphs](mixed/README.md) treats polynomial and fixed-quadratic-coefficient families together in all characteristics. [PDF](mixed/mixed-quadratics.pdf)
+
 **A partial result on [Erdős problem 734](https://www.erdosproblems.com/734), 24 December 2026.** The existence of the requested designs without additional assumptions remains open in this work.
 
 [Read the paper (PDF)](sloped-families.pdf) · [LaTeX source](sloped-families.tex) · [Lean lemmas](Fibres.lean) · [Finite checks](check.py) · [Examples](examples.py)
